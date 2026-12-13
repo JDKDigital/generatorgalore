@@ -38,8 +38,8 @@ public class Config
                     .defineInRange("tickRate", 5, 1, 64);
 
             increasedConsumption = builder
-                    .comment("Make 8x and 64x increase the consumption rate and not just the production rate. This will be default on in 1.22")
-                    .define("increasedConsumption", false);
+                    .comment("Make 8x and 64x increase the consumption rate and not just the production rate")
+                    .define("increasedConsumption", true);
 
             builder.pop();
         }
